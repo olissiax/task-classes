@@ -5,4 +5,24 @@
 - Класс должен иметь метод increment, который увеличивает counter на 1 и возвращает результат
 - Класс должен иметь метод decrement, который уменьшает counter на 1 и возвращает результат
  */
-export class Counter {}
+export class Counter {
+    // Значение счётчика
+    counter: number;
+
+    // Конструктор с необязательным параметром start
+    constructor(start: number = 0) {
+        this.counter = start;
+    }
+
+    // Метод increment: увеличивает counter на 1 и возвращает результат
+    increment(): number {
+        this.counter++;
+        return this.counter;
+    }
+
+    // Метод decrement: уменьшает counter на 1 и возвращает результат
+    decrement(): number {
+        this.counter--;
+        return this.counter;
+    }
+}
